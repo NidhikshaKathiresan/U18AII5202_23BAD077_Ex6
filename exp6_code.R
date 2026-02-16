@@ -1,5 +1,5 @@
 
-print("Vikasini M,23BAD127")
+print("Nidhiksha M K,23BAD077")
 
 library(ggplot2)
 library(dplyr)
@@ -72,4 +72,5 @@ ggplot(retail_data, aes(
     y = "Profit",
     color = "Customer Segment"
   ) +
+
   theme_minimal()
