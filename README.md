@@ -1,5 +1,5 @@
-# U18AII5202_23BAD127_Ex6
 Retail Data Visualization using R
+Nidhiksha M K 23BAD077
 Description
 
 This project uses R to analyze and visualize retail business data.
